@@ -15,7 +15,7 @@ Prototype de jeu de stratégie au tour par tour dans le navigateur, inspiré des
 
 ## Graphismes
 
-Les créatures sont dessinées par code, sauf le Golem d'ambre, qui utilise un sprite en pixel art (`sprites/`).
+Toutes les créatures et les deux héros utilisent des sprites en pixel art (`sprites/`), générés avec Midjourney puis pixellisés. Les images d’origine sont dans `sprites/sources/`.
 
 `tools/pixelize.py` transforme une image générée (par exemple avec Midjourney) en sprite : détourage du fond, mise à l'échelle sur une grille de pixels, palette de 32 couleurs et contour sombre.
 
